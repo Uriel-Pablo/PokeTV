@@ -1,0 +1,63 @@
+PokeTV - software y recursos de terceros
+=========================================
+
+PokeTV es un proyecto sin animo de lucro y sin afiliacion con
+Nintendo, Game Freak, The Pokemon Company ni Pokemon Project.
+Pokemon y los nombres de los capitulos pertenecen a sus
+respectivos duenos. Los capitulos se reproducen en streaming
+desde Pokemon Project (pkproject.net); no se redistribuyen.
+
+El codigo propio de PokeTV es MIT (LICENSE en esta carpeta).
+Este archivo recoge el software y los recursos de terceros.
+Oferta de fuente GPL/LGPL de libmpv: SOURCE.txt en esta carpeta.
+
+Enlazado estatico dentro de lib/libmpv.so.2
+-------------------------------------------
+- mpv 0.35.1 (libmpv): compilado con la opcion gpl=true por
+  defecto, asi que el binario de libmpv queda bajo GPLv2 o
+  posterior. Textos: mpv-0.35.1-LICENSE.GPL.txt y
+  mpv-0.35.1-LICENSE.LGPL.txt (partes LGPL).
+- FFmpeg 5.1.6: compilado sin --enable-gpl y con
+  --enable-version3, es decir LGPLv3. Textos:
+  ffmpeg-5.1.6-LICENSE.md y ffmpeg-5.1.6-COPYING.LGPLv3.txt.
+- Mbed TLS 3.6.2: doble licencia Apache-2.0 o GPL-2.0-or-later.
+  Texto: mbedtls-3.6.2-LICENSE.txt.
+- zlib 1.3.1: licencia zlib. Texto: zlib-1.3.1-LICENSE.txt.
+- FreeType 2.13.3: FreeType License o GPLv2. Textos:
+  freetype-2.13.3-LICENSE.txt, freetype-2.13.3-FTL.txt y
+  freetype-2.13.3-GPLv2.txt.
+- FriBidi 1.0.16: LGPLv2.1 o posterior. Textos:
+  fribidi-1.0.16-COPYING.txt y fribidi-1.0.16-AUTHORS.txt.
+- HarfBuzz 8.5.0: MIT (Old MIT). Texto:
+  harfbuzz-8.5.0-COPYING.txt.
+- libass 0.17.3: ISC. Texto: libass-0.17.3-COPYING.txt.
+
+En el binario de la app
+-----------------------
+- stb_image (JPEG/PNG): MIT o dominio publico. Texto:
+  stb_image-LICENSE.txt.
+- Glifos prerasterizados de DejaVu Sans: licencia permisiva
+  DejaVu. Texto: dejavu-fonts-copyright.txt.
+- lib/libatomic.so.1: runtime de GCC (GPLv3 con excepcion de
+  runtime). Texto aun no recopilado en esta carpeta.
+
+Del sistema BananaOS (no se redistribuyen en el paquete)
+--------------------------------------------------------
+- SDL2: zlib. Texto de referencia: SDL2-LICENSE.txt.
+- libasound (ALSA): LGPL. Solo se usaron cabeceras al compilar;
+  la libreria es la del sistema. Texto: alsa-lib-COPYING.txt.
+- libc/libm, EGL/GLES: del sistema.
+
+Recursos graficos y textos
+--------------------------
+- Pokeball del papel tapiz: SoyGalem via Noun Project, CC BY 3.0.
+- Posters de serie/temporada: theposterdb, usuario luiszalazar93.
+  Sin licencia libre conocida; se acredita la fuente. Posters,
+  logo y nombres se muestran como uso justo sin animo de lucro,
+  solo para identificar cada serie y temporada.
+- Iconos de interfaz: Lucide, ISC (deriva de Feather, MIT).
+- Iconos de botones: Kenney Input Prompts, CC0 1.0.
+- Titulos y capitulos: Pokemon Project (pkproject.net), en
+  streaming con peticiones amables no masivas, sin redistribuir.
+  Descripciones: pokemon.com, reproducidas con atribucion como
+  uso justo sin animo de lucro. Detalle en la pantalla Info.

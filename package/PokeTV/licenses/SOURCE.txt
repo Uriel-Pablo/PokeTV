@@ -1,0 +1,41 @@
+PokeTV - oferta de codigo fuente (GPL/LGPL)
+============================================
+
+El paquete incluye lib/libmpv.so.2, compilado a medida con mpv
+0.35.1 con la opcion gpl=true, por lo que ese binario queda bajo
+GPLv2 o posterior (con partes LGPL). Dentro van enlazados
+estaticamente FFmpeg 5.1.6 (LGPLv3) y las demas librerias
+listadas en THIRD-PARTY.txt, cada una con su licencia en esta
+misma carpeta.
+
+Corresponding source: el codigo fuente completo y sin modificar
+de cada componente esta en su proyecto original, en las
+versiones exactas siguientes:
+
+- mpv 0.35.1
+  https://github.com/mpv-player/mpv/releases/tag/v0.35.1
+- FFmpeg 5.1.6
+  https://ffmpeg.org/releases/ffmpeg-5.1.6.tar.xz
+- Mbed TLS 3.6.2
+  https://github.com/Mbed-TLS/mbedtls/releases/tag/v3.6.2
+- zlib 1.3.1
+  https://www.zlib.net/zlib-1.3.1.tar.gz
+- FreeType 2.13.3
+  https://download.savannah.gnu.org/releases/freetype/freetype-2.13.3.tar.gz
+- FriBidi 1.0.16
+  https://github.com/fribidi/fribidi/releases/tag/v1.0.16
+- HarfBuzz 8.5.0
+  https://github.com/harfbuzz/harfbuzz/releases/tag/8.5.0
+- libass 0.17.3
+  https://github.com/libass/libass/releases/tag/0.17.3
+
+No se aplico ningun parche al codigo de esos proyectos: solo se
+eligieron opciones de compilacion (recorte minimo para la RG DS
+Plus). Las opciones exactas y el procedimiento estan en
+docs/BUILD-LIBMPV.md del repositorio de PokeTV. Si recibiste
+este paquete sin acceso al repositorio, pide el documento de
+compilacion a quien te lo distribuyo: esta oferta vale para
+cualquiera que reciba el binario.
+
+El codigo propio de PokeTV es MIT (ver LICENSE en el
+repositorio y en esta carpeta del paquete).

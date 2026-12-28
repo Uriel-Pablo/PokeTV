@@ -1,0 +1,48 @@
+# PokeTV - no versionar
+# Compilacion local: toolchains, fuentes de libmpv y artefactos
+.work/
+# Historico de zips por version (217 MB; las releases iran a GitHub)
+archivo/
+# Paquetes generados (parche y completo se regeneran al entregar)
+*.zip
+# Referencias grandes de diseno: maquetas, capturas y caratulas
+# originales. Solo se versionan los SVG fuente de iconos/botones
+# y el papel tapiz, que alimentan tools/generar_*.py.
+referencias/*.jpg
+referencias/*.png
+referencias/caratulas/
+referencias/miniaturas-splash/
+# Datos intermedios de catalogo/textos (el resultado versionado es
+# src/catalogo_completo.h; estos JSON se regeneran con tools/)
+catalogo-completo.json
+catalogo-descripciones.json
+catalogo-4x3.json
+textos-en.json
+titulos-idiomas.json
+catalogo-partes/
+referencias/descripciones-temporadas.json
+# Cache HTML de tools/generar_descripciones.py
+tools/.cache/
+__pycache__/
+# Runtime de la app si se ejecuta desde el repo o se copia el
+# paquete de vuelta: estado, config, log y cache de miniaturas
+package/PokeTV/*.txt
+package/PokeTV/*.log
+package/PokeTV/*.log.1
+package/PokeTV/.panel-off
+package/PokeTV/cache/
+poke-tv*.log
+poke-tv*.log.1
+poke-tv-*.txt
+# Binarios del paquete: se compilan con el toolchain Bootlin;
+# en el repo va el codigo, no el binario ni libmpv
+package/PokeTV/bin/
+package/PokeTV/lib/
+
+# Notas internas de desarrollo (no van al repo publico)
+README-interno.md
+ESTADO.md
+AUDITORIA.md
+DISENO-UI.md
+CATALOGO-COMPLETO.md
+FALTANTES.md
