@@ -11,7 +11,7 @@ Full streaming catalog from [Pokémon Project](https://pkproject.net): the Ash s
 
 ## Installation
 
-1. Download `PokeTV-0.1-completo.zip` from the [v0.1 release](https://github.com/Uriel-Pablo/PokeTV/releases/tag/v0.1).
+1. Download `PokeTV-0.1.zip` from the [v0.1 release](https://github.com/Uriel-Pablo/PokeTV/releases/tag/v0.1).
 2. Extract the ZIP onto the BananaOS SD card, preserving the folder structure (`PokeTV/` inside `Apps/` on the first partition, and `media/` at the root of the first partition).
 3. Restart the console or refresh the app list. PokeTV will appear with its icon and box art.
 
