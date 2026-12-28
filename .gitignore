@@ -3,7 +3,7 @@
 .work/
 # Historico de zips por version (217 MB; las releases iran a GitHub)
 archivo/
-# Paquetes generados (parche y completo se regeneran al entregar)
+# Paquetes generados (parche y zip de la release se regeneran al entregar)
 *.zip
 # Referencias grandes de diseno: maquetas, capturas y caratulas
 # originales. Solo se versionan los SVG fuente de iconos/botones

@@ -1,8 +1,19 @@
 # PokeTV — BananaOS (RG DS Plus)
 
-A Pokémon episode player for the Anbernic RG DS Plus running BananaOS: full-screen video on the top display, catalog and controls on the bottom. Lightweight, minimal, and focused on performance and battery life, in line with the BananaOS philosophy. No bezels, no IPTV, and no radio.
+A Pokémon episode player for the Anbernic RG DS Plus running
+BananaOS: full-screen video on the top display, catalog and
+controls on the bottom. Lightweight, minimal, and focused on
+performance and battery life, in line with the BananaOS
+philosophy. No bezels, no IPTV, and no radio.
 
-Full streaming catalog from [Pokémon Project](https://pkproject.net): the Ash series (25 seasons, 1,236 episodes) and the Liko / Horizons series (3 seasons, 136 episodes). Titles in 8 languages, descriptions in Latin American Spanish and English, per-language audio depending on the source, Continue Watching, favorites, history, shuffle, playback speed, and language settings. Fresh installs default to English.
+Full streaming catalog from
+[Pokémon Project](https://pkproject.net): the Ash series
+(25 seasons, 1,236 episodes) and the Liko / Horizons series
+(3 seasons, 136 episodes). Titles in 8 languages, descriptions
+in Latin American Spanish and English, per-language audio
+depending on the source, Continue Watching, favorites, history,
+shuffle, playback speed, and language settings. Fresh installs
+default to English.
 
 ![Home](docs/screenshots/inicio.jpg)
 ![Season](docs/screenshots/temporada.jpg)
@@ -11,63 +22,61 @@ Full streaming catalog from [Pokémon Project](https://pkproject.net): the Ash s
 
 ## Installation
 
-1. Download `PokeTV-0.1.zip` from the [v0.1 release](https://github.com/Uriel-Pablo/PokeTV/releases/tag/v0.1).
-2. Extract the ZIP onto the BananaOS SD card, preserving the folder structure (`PokeTV/` inside `Apps/` on the first partition, and `media/` at the root of the first partition).
-3. Restart the console or refresh the app list. PokeTV will appear with its icon and box art.
+1. Download the release zip (`PokeTV-0.1.zip`).
+2. Extract it and copy `PokeTV.sh`, the `PokeTV/` folder, and
+   `media/` to `roms/ports` on the SD card (over SMB works).
+3. Launch **PokeTV** from the Ports shelf with Wi-Fi on: it
+   streams, episodes are not downloaded.
 
-An internet connection is required for the catalog and streaming.
-
-## Features
-
-- Dual-screen layout: video on top (640×480), catalog/controls below (640×480), with touch support.
-- Series, season, and episode browsing with artwork, title, description, and date.
-- Continue Watching with the exact position, history, favorites, shuffle (R1), and search by number (R2).
-- Skip intro/outro: L1/L2 −10 s, R2 +30 s, and L2+R2 to skip 90 s.
-- Playback speed from 0.5× to 2×, a screen-off mode (X) to save battery, and a settings menu (Y).
-- Titles in 8 languages (es, en, ja, fr, it, de, pt, ko) and descriptions in Latin American Spanish/English. The interface supports es/en/ja/fr/it/de.
-- C11 + SDL2 + libmpv (hardware decoding). Approximately 2.2 MB.
+To update, copy the new version over the old one; your
+settings, position, watched marks, favorites, and history are
+kept.
 
 ## Controls
 
-| Button | Catalog | Player |
-| --- | --- | --- |
-| D-pad / left stick | Navigate | D-pad: seek/skip intro-outro · stick: episode/volume |
-| A | Open / play | Pause |
-| B | Back | Back to catalog |
-| X | Favorite | Screen off |
-| Y | Settings | Speed |
-| L1 / R1 | Previous / next season | −10 s / shuffle |
-| L2 / R2 | Jump to a season / search by number | −90 s / +30 s (L2+R2: +90 s) |
-| Start | Continue Watching | Continue Watching |
-| Select | Favorites | Favorites |
-| Touch | Tap items and buttons | Buttons and seek bar |
+- **D-pad / analog stick**: navigate. **L/R**: row or page.
+- **A**: open / play. **B**: back (on the home screen it asks
+  for confirmation before closing). **X** on an episode:
+  options (favorite, watched, go to its season).
+- **Anbernic button**: settings (app, title, description, and
+  audio languages, bottom-screen power-off, playback speed).
+- During playback: **A** pauses, **L/R** seek −10/+10 s,
+  **X/Y** play the next episode, **B** returns to the catalog,
+  and there are touch buttons on the bottom screen (previous,
+  speed, audio, favorite, exit). After 10 s without input, the
+  bottom screen turns off to save battery; any button wakes it.
+- In menus, the top screen shows a bar with Wi-Fi, clock, and
+  battery, plus a short controls guide.
 
-## Package structure
+## Credits and licenses
 
-```
-package/
-  PokeTV/            -> Apps/PokeTV/ on the SD card (first partition)
-    PokeTV           binary (aarch64)
-    launch.sh        launcher
-    icon.png         icon (192×192)
-    logo.png         logo
-    caratulas.jpg    artwork sheet (6×6)
-    config.json      default settings
-    LICENSE          MIT
-  media/box/
-    PokeTV.png       box art -> media/box/ on the SD card
-```
+A non-profit fan project. **Not affiliated with Nintendo,
+Game Freak, The Pokémon Company, or Pokémon Project.** Pokémon,
+names, posters, logo, and descriptions belong to their
+respective owners and are shown credited, as fair use to
+identify each series and season; full details are on the app's
+Info screen. Episodes stream from Pokémon Project with polite,
+non-massive requests and are not redistributed.
 
-## Building
+- Episodes and titles: [Pokémon Project](https://pkproject.net).
+  Descriptions: pokemon.com, with attribution.
+- Posters: The Poster Database, user luiszalazar93.
+- Wallpaper Poké Ball: SoyGalem via the Noun Project, CC BY 3.0.
+- Icons: Lucide (ISC, derived from Feather MIT) and Kenney
+  Input Prompts (CC0 1.0).
+- PokeTV's own code: **MIT** license (see `LICENSE`).
+- Player: a minimal custom-built libmpv. mpv is built with
+  `gpl=true`, so that binary is **GPLv2 or later**; the FFmpeg
+  inside is LGPLv3. Source offer, exact versions, and how it
+  was built: `docs/BUILD-LIBMPV.md` and, in the package,
+  `PokeTV/licenses/SOURCE.txt`, with all third-party license
+  texts in `PokeTV/licenses/`.
 
-Requires the BananaOS toolchain (aarch64, SDL2, libmpv):
+## Changelog
 
-```sh
-make
-```
-
-## Credits and license
-
-- Episode catalog and streams: [Pokémon Project](https://pkproject.net).
-- Artwork: The Pokémon Company / Nintendo (fan project, not affiliated).
-- Code: MIT (see `LICENSE`).
+- **0.1** — First public release: full Ash and Liko catalog,
+  titles in 8 languages, Latin American Spanish/English
+  descriptions, per-language audio,
+  Continue Watching/favorites/history/shuffle, playback speed,
+  settings, notification bar, and controls guide. Earlier
+  development was internal prototyping.
