@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope: this MIT license covers PokeTV's own code only. It does not cover
-third-party software bundled or linked with it (notably libmpv, which is
-GPL — see licenses/SOURCE.txt in the package and docs/BUILD-LIBMPV.md in
-the repository), nor Pokémon-related names, artwork, posters, logos,
-episode titles or descriptions, which belong to their respective owners.
-See the Info screen in the app and licenses/THIRD-PARTY.txt.

@@ -15,10 +15,10 @@ depending on the source, Continue Watching, favorites, history,
 shuffle, playback speed, and language settings. Fresh installs
 default to English.
 
-![Home](docs/screenshots/inicio.jpg)
-![Season](docs/screenshots/temporada.jpg)
-![Settings](docs/screenshots/configuracion.jpg)
-![Player](docs/screenshots/reproductor.jpg)
+![Home](../../docs/screenshots/inicio.jpg)
+![Season](../../docs/screenshots/temporada.jpg)
+![Settings](../../docs/screenshots/configuracion.jpg)
+![Player](../../docs/screenshots/reproductor.jpg)
 
 ## Installation
 
